@@ -17,7 +17,7 @@ export default defineConfig({
 			title: 'Matiboux Guides',
 			// description: 'Documentation website with Starlight',
 			editLink: {
-				baseUrl: 'https://github.com/matiboux/matiboux-guides/edit/main/app/app/',
+				baseUrl: 'https://github.com/matiboux/matiboux-guides/edit/main/app/',
 			},
 			// Sidebar is overridden in this project
 			// Set config to empty here to avoid useless computation
