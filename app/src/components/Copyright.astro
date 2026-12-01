@@ -1,14 +1,14 @@
 ---
 import { Icon } from '@astrojs/starlight/components'
 
-const { shortText } = Astro.props
+// const { shortText } = Astro.props
 ---
 
 <div class="copyright-notice">
 	<ul>
 		<li>
-			<span class="icon icon-[mdi--copyright]" />
-			2024-2025
+			<span class="icon icon-[mdi--copyright]" />{' '}
+			2024-2025{' '}
 			<a href="https://matiboux.me" target="_blank">
 				Matiboux
 			</a>
@@ -16,14 +16,14 @@ const { shortText } = Astro.props
 		<li class="kudos">
 			<Icon name={'starlight'} />
 			<span>
-				Built with
+				Built with{' '}
 				<a href="https://starlight.astro.build/" target="_blank">
 					Starlight
 				</a>
 			</span>
 		</li>
 		<li>
-			<span class="icon icon-[mdi--contract-outline]" />
+			<span class="icon icon-[mdi--contract-outline]" />{' '}
 			{shortText
 				? <>
 					<span class="md:hidden">Content licensed under</span>
@@ -32,7 +32,7 @@ const { shortText } = Astro.props
 				: <>
 					Content licensed under
 				</>
-			}
+			}{' '}
 			<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
 				<img
 					src="https://mirrors.creativecommons.org/presskit/buttons/80x15/svg/by-sa.svg"
